@@ -30,3 +30,4 @@ The inspection and exploratory analysis provided an initial understanding of the
 - Matplotlib
 - Seaborn
 - Jupyter Notebook
+- Google Colab
